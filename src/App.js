@@ -11,10 +11,19 @@ function App() {
         <p>Frontend Developer | React Enthusiast | Learner</p>
 
         <div className="links">
-          <a href="https://www.linkedin.com/in/ann-mariya-biju-52843a316" target="_blank">
+          <a
+            href="https://www.linkedin.com/in/ann-mariya-biju-52843a316"
+            target="_blank"
+            rel="noreferrer"
+          >
             LinkedIn
           </a>
-          <a href="https://github.com/annn88" target="_blank">
+
+          <a
+            href="https://github.com/annn88"
+            target="_blank"
+            rel="noreferrer"
+          >
             GitHub
           </a>
         </div>
